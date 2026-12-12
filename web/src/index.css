@@ -1,8 +1,64 @@
 @import "tailwindcss";
 @import "@paperclipai/ui-kit/tokens.css";
 
+/*
+ * Orqestra Studio (DESIGN.md "Consumer surfaces"). This stylesheet loads only in
+ * the consumer app, so the shared primitives (dialogs, inputs, menus) take the
+ * Studio values here without touching the admin app.
+ */
+:root,
+.dark {
+  --background: var(--orq-surface);
+  --foreground: var(--orq-ink);
+  --card: var(--orq-raised);
+  --card-foreground: var(--orq-ink);
+  --popover: var(--orq-raised);
+  --popover-foreground: var(--orq-ink);
+  --primary: var(--orq-accent);
+  --primary-foreground: var(--orq-accent-foreground);
+  --secondary: var(--orq-stone);
+  --secondary-foreground: var(--orq-ink);
+  --muted: var(--orq-stone);
+  --muted-foreground: var(--orq-ink-muted);
+  --accent: var(--orq-stone);
+  --accent-foreground: var(--orq-ink);
+  --destructive: var(--orq-danger);
+  --border: var(--orq-border);
+  --input: var(--orq-border);
+  --ring: var(--orq-accent);
+}
+
 @layer base {
   body {
-    @apply bg-orq-surface text-orq-ink;
+    @apply bg-orq-surface text-orq-ink font-orq-body;
   }
+}
+
+/* Studio buttons are pills; dialogs and sheets keep soft paper corners. */
+[data-slot="button"] {
+  border-radius: var(--orq-radius-pill);
+}
+[data-slot="alert-dialog-content"],
+[data-slot="dialog-content"] {
+  border-radius: var(--orq-radius-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* A small uppercase label over a heading. */
+.orq-kicker {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--orq-ink-muted);
 }

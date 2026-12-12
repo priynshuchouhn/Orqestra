@@ -19,7 +19,7 @@ export function OrqestraDiscover() {
                 <category.icon className="size-5 text-orq-accent" aria-hidden="true" />
               </span>
               <div className="space-y-1">
-                <h2 id={`discover-${category.key}`} className="orq-display text-xl font-semibold text-orq-ink">{category.title}</h2>
+                <h2 id={`discover-${category.key}`} className="orq-display text-xl text-orq-ink">{category.title}</h2>
                 <p className="text-sm text-orq-ink-muted">{category.description}</p>
               </div>
             </div>

@@ -7,7 +7,7 @@ const TONE: Record<RequestStatus, string> = {
   planning: "bg-orq-accent-soft text-orq-accent",
   working: "bg-orq-accent-soft text-orq-accent",
   done: "bg-orq-success-soft text-orq-success",
-  stopped: "bg-orq-surface text-orq-ink-muted border border-orq-border",
+  stopped: "bg-orq-stone text-orq-ink-muted",
 };
 
 const ICON = {

@@ -160,7 +160,7 @@ function NewChat({ available, ownKeyReplyCredits }: { available: boolean; ownKey
   return (
     <section className="flex min-h-[28rem] flex-col justify-between gap-6">
       <div className="space-y-2 pt-6">
-        <h1 className="orq-display text-3xl font-semibold text-orq-ink">Chat with the Designer</h1>
+        <h1 className="orq-display text-3xl text-orq-ink">Chat with the Designer</h1>
         <p className="orq-reading max-w-prose text-base text-orq-ink-muted">
           Think a task through before you start it. The Designer can help you shape a request, or set up work that repeats as an automation you approve.
           {ownKeyReplyCredits !== null ? ` Each reply uses your OpenRouter key and costs ${creditsText(String(ownKeyReplyCredits))}.` : " Each reply costs credits for what it uses."}
@@ -298,7 +298,7 @@ function ChatThread({ conversationId, available }: { conversationId: string; ava
           <Button asChild variant="ghost" size="icon" className="size-11 md:hidden">
             <Link to="/chat" aria-label="All chats"><ArrowLeft aria-hidden="true" /></Link>
           </Button>
-          <h1 className="orq-display truncate text-xl font-semibold text-orq-ink">{detail.data!.title}</h1>
+          <h1 className="orq-display truncate text-xl text-orq-ink">{detail.data!.title}</h1>
         </div>
         <ConversationMenu conversation={detail.data!} />
       </header>

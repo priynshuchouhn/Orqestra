@@ -20,7 +20,7 @@ import { QueryErrorState, useQueryView } from "./QueryView";
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="space-y-3">
-      <h2 className="orq-display text-xl font-semibold text-orq-ink">{title}</h2>
+      <h2 className="orq-display text-xl text-orq-ink">{title}</h2>
       {children}
     </section>
   );
@@ -133,7 +133,7 @@ export function ResultsView({ mission, brief, plan, report }: { mission: Mission
           {completed ? <CheckCircle2 className="size-4" aria-hidden="true" /> : <AlertTriangle className="size-4" aria-hidden="true" />}
           {completed ? "Every step of the plan is done" : "This request stopped before every step was done"}
         </p>
-        {brief ? <p className="orq-display text-2xl font-semibold text-orq-ink">{brief.outcomeSummary}</p> : null}
+        {brief ? <p className="orq-display text-2xl text-orq-ink">{brief.outcomeSummary}</p> : null}
         <div className="flex flex-wrap gap-3">
           {report ? (
             <Button variant="orq" className="min-h-11" aria-expanded={reportOpen} onClick={() => setReportOpen((open) => !open)}>

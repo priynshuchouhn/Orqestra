@@ -111,8 +111,8 @@ export function AuthPage({ mode }: { mode: Mode }) {
     <main className="orq-surface flex min-h-dvh items-start justify-center px-4 pt-16 sm:pt-24">
       <div className="w-full max-w-md space-y-8">
         <header className="space-y-3 text-center">
-          <p className="orq-display text-lg font-semibold text-orq-accent">Orqestra</p>
-          <h1 className="orq-display text-3xl font-semibold text-orq-ink">{copy.title}</h1>
+          <p className="orq-display text-lg text-orq-accent">Orqestra</p>
+          <h1 className="orq-display text-3xl text-orq-ink">{copy.title}</h1>
           <p className="text-base text-orq-ink-muted">{copy.lede}</p>
         </header>
 

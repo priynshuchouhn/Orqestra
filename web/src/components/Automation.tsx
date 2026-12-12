@@ -136,7 +136,7 @@ export function DraftCard({ message, conversationId, automation }: {
           <p className="flex items-center gap-1.5 text-xs font-medium uppercase tracking-wide text-orq-accent">
             <Zap className="size-3.5" aria-hidden="true" />Automation draft
           </p>
-          <h3 className="orq-display text-lg font-semibold text-orq-ink">{draft.name}</h3>
+          <h3 className="orq-display text-lg text-orq-ink">{draft.name}</h3>
           <p className="orq-reading text-sm text-orq-ink-muted">{draft.summary}</p>
         </header>
         <dl className="grid gap-x-4 gap-y-1 text-sm sm:grid-cols-[auto_1fr]">
