@@ -245,32 +245,32 @@ export function OrqestraSettings() {
         <div className="orq-reading space-y-10">
           {isTeam ? (
             <section id="members" aria-labelledby="orq-settings-members" className="scroll-mt-6 space-y-4 rounded-2xl border border-orq-border bg-orq-raised p-5 sm:p-6">
-              <h2 id="orq-settings-members" className="orq-display text-xl font-semibold text-orq-ink">Members</h2>
+              <h2 id="orq-settings-members" className="orq-display text-xl text-orq-ink">Members</h2>
               <TeamMembersPanel />
             </section>
           ) : null}
           <section id="credits" aria-labelledby="orq-settings-credits" className="scroll-mt-6 space-y-4 rounded-2xl border border-orq-border bg-orq-raised p-5 sm:p-6">
-            <h2 id="orq-settings-credits" className="orq-display text-xl font-semibold text-orq-ink">Credits</h2>
+            <h2 id="orq-settings-credits" className="orq-display text-xl text-orq-ink">Credits</h2>
             <CreditsPanel />
           </section>
           {canManageKey ? <section id="model-key" aria-labelledby="orq-settings-model-key" className="scroll-mt-6 space-y-4 rounded-2xl border border-orq-border bg-orq-raised p-5 sm:p-6">
-            <h2 id="orq-settings-model-key" className="orq-display text-xl font-semibold text-orq-ink">Model key</h2>
+            <h2 id="orq-settings-model-key" className="orq-display text-xl text-orq-ink">Model key</h2>
             <ModelKeyPanel companyId={selectedCompanyId} />
           </section> : null}
           <section id="apps" aria-labelledby="orq-settings-apps" className="scroll-mt-6 space-y-4 rounded-2xl border border-orq-border bg-orq-raised p-5 sm:p-6">
-            <h2 id="orq-settings-apps" className="orq-display text-xl font-semibold text-orq-ink">Apps</h2>
+            <h2 id="orq-settings-apps" className="orq-display text-xl text-orq-ink">Apps</h2>
             <AppsSummary />
           </section>
           <section aria-labelledby="orq-settings-spending" className="space-y-4 rounded-2xl border border-orq-border bg-orq-raised p-5 sm:p-6">
-            <h2 id="orq-settings-spending" className="orq-display text-xl font-semibold text-orq-ink">Spending</h2>
+            <h2 id="orq-settings-spending" className="orq-display text-xl text-orq-ink">Spending</h2>
             <SpendingSettings companyId={selectedCompanyId} />
           </section>
           <section aria-labelledby="orq-settings-appearance" className="space-y-4">
-            <h2 id="orq-settings-appearance" className="orq-display text-xl font-semibold text-orq-ink">Appearance</h2>
+            <h2 id="orq-settings-appearance" className="orq-display text-xl text-orq-ink">Appearance</h2>
             <Appearance />
           </section>
           <section aria-labelledby="orq-settings-account" className="space-y-4">
-            <h2 id="orq-settings-account" className="orq-display text-xl font-semibold text-orq-ink">Account</h2>
+            <h2 id="orq-settings-account" className="orq-display text-xl text-orq-ink">Account</h2>
             <Account />
           </section>
         </div>

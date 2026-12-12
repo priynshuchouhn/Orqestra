@@ -48,7 +48,7 @@ function AutomationList() {
   return (
     <section className="space-y-6">
       <div className="space-y-2 pt-2">
-        <h1 className="orq-display text-3xl font-semibold text-orq-ink">Automations</h1>
+        <h1 className="orq-display text-3xl text-orq-ink">Automations</h1>
         <p className="orq-reading max-w-prose text-base text-orq-ink-muted">
           Work that repeats, set up with the Designer in Chat. Each run posts its result in the chat it came from.
         </p>
@@ -134,7 +134,7 @@ function AutomationDetail({ automationId }: { automationId: string }) {
         </Link>
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0 space-y-1">
-            <h1 className="orq-display text-2xl font-semibold text-orq-ink">{automation.name}</h1>
+            <h1 className="orq-display text-2xl text-orq-ink">{automation.name}</h1>
             {draft ? <p className="orq-reading text-base text-orq-ink-muted">{draft.summary}</p> : null}
           </div>
           <AutomationStatePill state={automation.state} />

@@ -89,7 +89,7 @@ function AppsBody({ apps, canManage }: { apps: ConsumerAppView[]; canManage: boo
         </p>
       ) : null}
       <section aria-labelledby="orq-apps-connected" className="space-y-3">
-        <h2 id="orq-apps-connected" className="orq-display text-xl font-semibold text-orq-ink">Connected</h2>
+        <h2 id="orq-apps-connected" className="orq-display text-xl text-orq-ink">Connected</h2>
         {connected.length ? (
           <ul className="space-y-2">
             {connected.map((app) => <ConnectedApp key={app.slug} app={app} canManage={canManage} />)}
@@ -99,7 +99,7 @@ function AppsBody({ apps, canManage }: { apps: ConsumerAppView[]; canManage: boo
         )}
       </section>
       <section aria-labelledby="orq-apps-add" className="space-y-4">
-        <h2 id="orq-apps-add" className="orq-display text-xl font-semibold text-orq-ink">Add an app</h2>
+        <h2 id="orq-apps-add" className="orq-display text-xl text-orq-ink">Add an app</h2>
         <div className="relative max-w-md">
           <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-orq-ink-muted" aria-hidden="true" />
           <Input

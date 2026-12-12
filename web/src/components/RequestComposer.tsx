@@ -200,7 +200,7 @@ export function RequestComposer({
       {followUpOf ? (
         <p className="text-sm text-orq-ink-muted">Following up on <span className="font-medium text-orq-ink">{followUpOf.title}</span></p>
       ) : null}
-      <div className="rounded-2xl border border-orq-border bg-orq-raised p-2 shadow-sm focus-within:border-orq-accent">
+      <div className="rounded-3xl border border-orq-border bg-orq-raised p-3 shadow-orq-lift transition-colors focus-within:border-orq-ink">
         <label htmlFor={fieldId} className="sr-only">Describe what you need</label>
         <Textarea
           id={fieldId}
@@ -224,7 +224,7 @@ export function RequestComposer({
           aria-invalid={error ? true : undefined}
           className={cn(
             "resize-none border-0 bg-transparent dark:bg-transparent text-orq-ink shadow-none placeholder:text-orq-ink-muted focus-visible:ring-0",
-            hero ? "min-h-32 text-lg" : "min-h-24 text-base",
+            hero ? "min-h-36 text-lg" : "min-h-24 text-base",
           )}
         />
         <div className="flex flex-wrap items-center justify-between gap-3 px-2 pb-1">
@@ -348,7 +348,7 @@ export function RequestComposer({
                     setEdited(true);
                     textareaRef.current?.focus();
                   }}
-                  className="orq-focus min-h-11 rounded-full border border-orq-border bg-orq-raised px-4 py-2 text-left text-sm text-orq-ink transition-colors hover:border-orq-accent"
+                  className="orq-focus min-h-11 rounded-full border border-orq-border bg-transparent px-4 py-2 text-left text-sm text-orq-ink transition-colors hover:border-orq-ink hover:bg-orq-raised"
                 >
                   {example}
                 </button>

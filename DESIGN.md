@@ -65,10 +65,21 @@ pages only:
   limit and that subscription costs are not counted.
 - **Advanced is opt-in.** Models, providers, runners and task identifiers stay
   behind an Advanced disclosure or a link to the operator page.
-- **Visual identity "Calm studio".** Light first, dark through the app theme.
-  The `--orq-*` tokens in the kit (`packages/ui-kit/src/styles/tokens.css`; warm neutrals, a teal accent, amber
-  only for spending) are the only colors these pages use. Status hues on these
-  pages come from the same `--orq-*` set.
+- **Visual identity "Orqestra Studio".** Editorial and calm: ivory and paper
+  neutrals, ink type, one cobalt action colour. Coral marks what needs you or
+  your money, sage marks what is done; both are shapes and tints, and text in
+  those roles uses the darker warn and success tokens. Instrument Serif sets
+  display text (one weight, never bold) and Instrument Sans everything people
+  read and use. Buttons are pills; status is always a shape plus a word. Light
+  first, dark through the app theme. The `--orq-*` tokens in the kit
+  (`packages/ui-kit/src/styles/tokens.css`) are the only colors these pages
+  use; `web/src/index.css` points the shared primitives' semantic tokens at
+  them, so dialogs and inputs match without touching the admin app.
+- **Layouts.** Marketing-style pages (Home, Discover) use a 12-column grid up to
+  `--orq-page-width`, with at most one dark "ink band" section. A request is a
+  conversation: a sidebar of requests, one thread built only from the
+  request's real state (never invented replies), a composer for changes, and
+  a side panel for progress, results, team and spending.
 
 Everything else in this document still applies: the token-only rule, one
 component per job, form footers, monospace for money, visible focus and

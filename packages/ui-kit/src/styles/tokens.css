@@ -62,7 +62,15 @@
   --color-orq-success-soft: var(--orq-success-soft);
   --color-orq-danger: var(--orq-danger);
   --color-orq-danger-soft: var(--orq-danger-soft);
+  --color-orq-stone: var(--orq-stone);
+  --color-orq-coral: var(--orq-coral);
+  --color-orq-sage: var(--orq-sage);
+  --color-orq-night: var(--orq-night);
+  --color-orq-night-ink: var(--orq-night-ink);
+  --color-orq-night-muted: var(--orq-night-muted);
   --font-orq-display: var(--orq-font-display);
+  --font-orq-body: var(--orq-font-body);
+  --shadow-orq-lift: var(--orq-shadow-lift);
   /* Multiplicative radius ladder (modern shadcn/Tailwind v4 mapping):
      sm/md/lg/xl/2xl/3xl/4xl = 0.6/0.8/1.0/1.4/1.8/2.2/2.6 x the single
      --radius knob (base anchor 0.5rem = 8px; rounded-lg IS the anchor).
@@ -657,60 +665,85 @@
 }
 
 /* ==========================================================================
-   Orqestra consumer surfaces ("Calm studio")
-   Warm paper neutrals, one deep-teal accent, amber reserved for spending.
-   Light-first; dark follows the app theme. Contrast (WCAG 2.x, measured):
-   ink 16.6:1, ink-muted 7.3:1 (dark 6.9:1), accent on surface 5.2:1
-   (dark 11.8:1), warn 5.0:1, white on accent 5.5:1.
+   Orqestra consumer surfaces ("Orqestra Studio")
+   Ivory and paper neutrals, ink type, one cobalt action colour; coral marks
+   what needs you or your money, sage marks what is done. A serif for display,
+   a sans for everything you read and use. Light-first; dark follows the app theme.
+   Contrast (WCAG 2.x, measured): ink on ivory 16.6:1, ink-muted 5.2:1
+   (dark 8.2:1), cobalt on ivory 5.3:1 (dark 7.9:1), white on cobalt 5.8:1,
+   warn 6.4:1, success 7.1:1, night-muted on night 9.7:1.
    ========================================================================== */
 :root {
-  --orq-surface: #faf9f7;
-  --orq-raised: #ffffff;
-  --orq-ink: #1c1917;
-  --orq-ink-muted: #57534e;
-  --orq-border: #e7e5e4;
-  --orq-accent: #0f766e;
+  --orq-surface: #f8f6f1;
+  --orq-raised: #fffdf9;
+  --orq-ink: #171717;
+  --orq-ink-muted: #6b675f;
+  --orq-border: #eae6de;
+  --orq-accent: #4659d5;
   --orq-accent-foreground: #ffffff;
-  --orq-accent-soft: #f0fdfa;
-  --orq-warn: #b45309;
-  --orq-warn-soft: #fffbeb;
-  --orq-success: #15803d;
-  --orq-success-soft: #f0fdf4;
-  --orq-danger: #b91c1c;
-  --orq-danger-soft: #fef2f2;
-  /* No extra font package: Inter at display sizes, tightened by the recipe below. */
-  --orq-font-display: var(--font-sans);
-  --orq-display-tracking: -0.02em;
+  --orq-accent-soft: #e9ecfb;
+  --orq-warn: #9a3b22;
+  --orq-warn-soft: #fbe9e2;
+  --orq-success: #3f5a37;
+  --orq-success-soft: #e8eee4;
+  --orq-danger: #a1261b;
+  --orq-danger-soft: #fbe5e1;
+  /* Studio accents: drawn shapes and tints, never text. */
+  --orq-stone: #eae6de;
+  --orq-coral: #e58b72;
+  --orq-sage: #b7c5b0;
+  /* The ink band: one dark section per page at most. */
+  --orq-night: #1e1d1b;
+  --orq-night-ink: #f8f6f1;
+  --orq-night-muted: #c9c4ba;
+  --orq-font-display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --orq-font-body: "Instrument Sans", var(--font-sans);
+  --orq-display-tracking: -0.015em;
+  --orq-radius-pill: 999px;
+  --orq-radius-card: 1.25rem;
+  --orq-shadow-lift: 0 24px 48px -32px rgb(23 23 23 / 0.45);
+  --orq-sidebar-width: 17rem;
   --orq-reading-width: 45rem;
-  --orq-page-width: 72rem;
+  --orq-page-width: 82.5rem;
 }
 
 .dark {
-  --orq-surface: #1c1917;
-  --orq-raised: #292524;
-  --orq-ink: #faf9f7;
-  --orq-ink-muted: #a8a29e;
-  --orq-border: #44403c;
-  --orq-accent: #5eead4;
-  --orq-accent-foreground: #042f2e;
-  --orq-accent-soft: #0f2e2b;
-  --orq-warn: #fcd34d;
-  --orq-warn-soft: #2d2410;
-  --orq-success: #86efac;
-  --orq-success-soft: #12261a;
-  --orq-danger: #fca5a5;
-  --orq-danger-soft: #2c1515;
+  --orq-surface: #161513;
+  --orq-raised: #211f1c;
+  --orq-ink: #f3f0e8;
+  --orq-ink-muted: #b3ada2;
+  --orq-border: #38352f;
+  --orq-accent: #9aa6f2;
+  --orq-accent-foreground: #12163a;
+  --orq-accent-soft: #23284a;
+  --orq-warn: #f0a58f;
+  --orq-warn-soft: #3a221b;
+  --orq-success: #b7c5b0;
+  --orq-success-soft: #1f2a1c;
+  --orq-danger: #f2a49a;
+  --orq-danger-soft: #3a1a17;
+  --orq-stone: #2c2a26;
+  --orq-coral: #d9826a;
+  --orq-sage: #8fa087;
+  --orq-night: #0e0d0c;
+  --orq-night-ink: #f3f0e8;
+  --orq-night-muted: #b3ada2;
+  --orq-shadow-lift: 0 24px 48px -32px rgb(0 0 0 / 0.8);
 }
 
 .orq-surface {
   background-color: var(--orq-surface);
   color: var(--orq-ink);
+  font-family: var(--orq-font-body);
 }
 
+/* Instrument Serif has one weight: display text is never bolded. */
 .orq-display {
   font-family: var(--orq-font-display);
+  font-weight: 400;
   letter-spacing: var(--orq-display-tracking);
-  text-wrap: balance;
+  line-height: 1.05;
+  text-wrap-style: balance;
 }
 
 .orq-reading {
